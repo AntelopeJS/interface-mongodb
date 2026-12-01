@@ -64,9 +64,9 @@ The interface depends on the official MongoDB driver:
 
 <!-- docs-compat: ./package.json#dependencies -->
 
-| Package   | Range     |
-| --------- | --------- |
-| `mongodb` | `^6.21.0` |
+| Package   | Range    |
+| --------- | -------- |
+| `mongodb` | `^7.0.0` |
 
 ## Contributing
 

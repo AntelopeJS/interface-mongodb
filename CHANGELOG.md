@@ -1,5 +1,53 @@
 # Changelog
 
+## v0.0.9
+
+[compare changes](https://github.com/AntelopeJS/interface-mongodb/compare/v0.0.8...v0.0.9)
+
+### 🩹 Fixes
+
+- **deps:** Update mongodb to v7 ([#71](https://github.com/AntelopeJS/interface-mongodb/pull/71))
+
+### 📖 Documentation
+
+- **readme:** Adopt the AntelopeJS framework README style ([#44](https://github.com/AntelopeJS/interface-mongodb/pull/44))
+- **readme:** State the description once ([#45](https://github.com/AntelopeJS/interface-mongodb/pull/45))
+
+### 📦 Build
+
+- **deps:** Move to tooling-configs 0.7.1 and cap @antelopejs ranges below the next minor ([#47](https://github.com/AntelopeJS/interface-mongodb/pull/47))
+- Move to @antelopejs/tooling-configs 0.8 and the three-tier CI ([#49](https://github.com/AntelopeJS/interface-mongodb/pull/49))
+- Roll out the trunk CI and merge queue ([#50](https://github.com/AntelopeJS/interface-mongodb/pull/50))
+- Move to tooling-configs 0.10.7 and a 24-hour release age ([#54](https://github.com/AntelopeJS/interface-mongodb/pull/54))
+- **ci:** Sync tooling-configs 0.10.12 ([#57](https://github.com/AntelopeJS/interface-mongodb/pull/57))
+- **deps:** Move tooling-configs to 0.10.14 ([#60](https://github.com/AntelopeJS/interface-mongodb/pull/60))
+- **deps:** Move tooling-configs to 0.10.15 ([#61](https://github.com/AntelopeJS/interface-mongodb/pull/61))
+
+### 🏡 Chore
+
+- **deps:** Update dependency oxlint-tsgolint to v7.0.2008 ([#55](https://github.com/AntelopeJS/interface-mongodb/pull/55))
+- **deps:** Update antelopejs tooling configs ([#58](https://github.com/AntelopeJS/interface-mongodb/pull/58))
+- **deps:** Update dependency @antelopejs/core to ~1.24.0 ([#59](https://github.com/AntelopeJS/interface-mongodb/pull/59))
+- **deps:** Update dependency @antelopejs/core to v1.24.12 ([#62](https://github.com/AntelopeJS/interface-mongodb/pull/62))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.16 ([#63](https://github.com/AntelopeJS/interface-mongodb/pull/63))
+- **deps:** Update dependency @antelopejs/core to ~1.25.0 ([#65](https://github.com/AntelopeJS/interface-mongodb/pull/65))
+- **deps:** Update dependency @types/node to ^22.20.7 ([#66](https://github.com/AntelopeJS/interface-mongodb/pull/66))
+- **deps:** Update non-major dependencies ([#67](https://github.com/AntelopeJS/interface-mongodb/pull/67))
+- **deps:** Update @antelopejs/tooling-configs to v0.10.18 ([#68](https://github.com/AntelopeJS/interface-mongodb/pull/68))
+- **deps:** Update dependency release-it to v21 ([#69](https://github.com/AntelopeJS/interface-mongodb/pull/69))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.19 ([#64](https://github.com/AntelopeJS/interface-mongodb/pull/64))
+- **deps:** Update dependency @antelopejs/core to v1.25.2 ([#72](https://github.com/AntelopeJS/interface-mongodb/pull/72))
+
+### 🤖 CI
+
+- Run the check jobs on Windows beside Linux ([#46](https://github.com/AntelopeJS/interface-mongodb/pull/46))
+- Re-sync the AntelopeJS pack for the release app ([#52](https://github.com/AntelopeJS/interface-mongodb/pull/52))
+- Stop forwarding the retired RELEASE_GITHUB_TOKEN ([#53](https://github.com/AntelopeJS/interface-mongodb/pull/53))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.0.8
 
 [compare changes](https://github.com/AntelopeJS/interface-mongodb/compare/v0.0.7...v0.0.8)

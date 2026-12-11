@@ -52,7 +52,8 @@
     "typecheck": "tsc --noEmit",
     "test": "pnpm run build",
     "suppressions": "antelopejs-suppressions",
-    "suppressions:update": "antelopejs-suppressions --update"
+    "suppressions:update": "antelopejs-suppressions --update",
+    "ci:gates": "npx -y --loglevel=error github:AntelopeJS/.github#v2 docs skills extra module-locks secrets"
   },
   "dependencies": {
     "mongodb": "^7.0.0"

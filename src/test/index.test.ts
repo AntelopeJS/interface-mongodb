@@ -1,7 +1,7 @@
 import * as assert from "node:assert/strict";
 import { test } from "node:test";
 import { MongoClient } from "mongodb";
-import { GetClient, internal } from "../dist/index.js";
+import { GetClient, internal } from "../index.ts";
 
 const fakeClient = (name: string) =>
   new MongoClient(`mongodb://localhost/${name}`);

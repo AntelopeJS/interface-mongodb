@@ -13,7 +13,7 @@ The AntelopeJS interface that hands modules the project's shared `MongoClient`, 
 
 ## Tests
 
-- The package has no runtime tests. `pnpm test` only runs `pnpm run build` (clean `dist`, then `tsc`), so `pnpm run checks` proves the package builds.
+- `pnpm test` builds the package (clean `dist`, then `tsc`) and runs the contract tests of `src/test/` with `node --test`.
 - `pnpm run checks` does not run the documentation check. CI runs it through the `docs-files` input in `.github/workflows/ci.yml`. To run it locally, clone `AntelopeJS/tooling-configs` at `v0.0.9` (the ref ci-node pins), run `npm ci --prefix actions/docs --omit=dev`, then run `node <clone>/actions/docs/check.mjs --files "$(printf 'README.md\ndocs')"` from this repository.
 
 ## Shipped files

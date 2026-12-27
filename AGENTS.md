@@ -5,7 +5,7 @@ The AntelopeJS interface that hands modules the project's shared `MongoClient`, 
 ## Contract
 
 - `GetClient()` is the public API. The `internal` namespace (`client`, `connected`, `SetClient`, `UnsetClient`) is marked `@internal`, but `@antelopejs/mongodb` (`src/connection.ts`) writes to it to publish and reset the connection. Renaming or reshaping any of these members breaks that implementation.
-- `@antelopejs/mongodb` depends on this package with a `>=0.0.6 <1.0.0` range, so a breaking change here also needs a new range there.
+- `@antelopejs/mongodb` lists this package in `optionalDependencies` with a `~` range, so a minor release here also needs a new range there.
 
 ## Versioning
 

@@ -5,7 +5,7 @@ The AntelopeJS interface that hands modules the project's shared `MongoClient`, 
 ## Contract
 
 - `GetClient()` is the public API. The `internal` namespace (`client`, `connected`, `SetClient`, `UnsetClient`) is marked `@internal`, but `@antelopejs/mongodb` (`src/connection.ts`) writes to it to publish and reset the connection. Renaming or reshaping any of these members breaks that implementation.
-- `@antelopejs/mongodb` depends on this package with a `>=0.0.6 <1.0.0` range, so a breaking change here also needs a new range there.
+- `@antelopejs/mongodb` lists this package in `optionalDependencies` with a `~` range, so a minor release here also needs a new range there.
 
 ## Versioning
 
@@ -13,8 +13,8 @@ The AntelopeJS interface that hands modules the project's shared `MongoClient`, 
 
 ## Tests
 
-- The package has no runtime tests. `pnpm test` only runs `pnpm run build` (clean `dist`, then `tsc`), so `pnpm run checks` proves the package builds.
-- `pnpm run checks` does not run the documentation check. CI runs it through the `docs-files` input in `.github/workflows/ci.yml`. To run it locally, clone `AntelopeJS/tooling-configs` at `v0.0.9` (the ref ci-node pins), run `npm ci --prefix actions/docs --omit=dev`, then run `node <clone>/actions/docs/check.mjs --files "$(printf 'README.md\ndocs')"` from this repository.
+- `pnpm test` builds the package (clean `dist`, then `tsc`) and runs the contract tests of `src/test/` with `node --test`.
+- `pnpm run checks` runs the documentation check in its `ci:gates` step, on the `docs-files` input of `.github/workflows/ci.yml`. To run that check alone, run `npx -y --loglevel=error github:AntelopeJS/.github#v2 docs`.
 
 ## Shipped files
 

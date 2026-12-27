@@ -34,6 +34,8 @@ Add the interface to the module that talks to MongoDB:
 pnpm add @antelopejs/interface-mongodb
 ```
 
+If the module also imports from `mongodb`, such as `ObjectId` or `Filter`, add the driver with `pnpm add mongodb@^7.0.0`.
+
 Then add the implementation to the project:
 
 ```bash

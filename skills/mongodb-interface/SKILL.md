@@ -22,7 +22,9 @@ import { GetClient } from "@antelopejs/interface-mongodb";
 The package has a single entry point (`.` in the exports map). It also exports
 an `internal` namespace from the same path, which is for providers only (see
 below). Driver types such as `MongoClient`, `ObjectId` and `Filter` come from
-the `mongodb` package, which is a regular dependency of this interface.
+the `mongodb` package. It is a dependency of this interface, but a module that
+imports from `mongodb` must also declare it (`pnpm add mongodb@^7.0.0`), or
+pnpm cannot resolve the import.
 
 ## Consuming
 

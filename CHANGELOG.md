@@ -1,5 +1,39 @@
 # Changelog
 
+## v0.1.0
+
+[compare changes](https://github.com/AntelopeJS/interface-mongodb/compare/v0.0.9...v0.1.0)
+
+### 🩹 Fixes
+
+- Correct the consumer docs and stop shipping compiled tests ([#89](https://github.com/AntelopeJS/interface-mongodb/pull/89))
+
+### 🏡 Chore
+
+- **deps:** Update dependency @antelopejs/core to v1.25.3 ([#73](https://github.com/AntelopeJS/interface-mongodb/pull/73))
+- **deps:** Update antelopejs tooling configs ([#74](https://github.com/AntelopeJS/interface-mongodb/pull/74))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.10.22 ([#75](https://github.com/AntelopeJS/interface-mongodb/pull/75))
+- **deps:** Update dependency @antelopejs/core to v1.25.5 ([#76](https://github.com/AntelopeJS/interface-mongodb/pull/76))
+- **deps:** Update dependency @antelopejs/tooling-configs to ~0.11.0 ([#77](https://github.com/AntelopeJS/interface-mongodb/pull/77))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.8 ([#78](https://github.com/AntelopeJS/interface-mongodb/pull/78))
+- **deps:** Update dependency @antelopejs/core to ~1.26.0 ([#79](https://github.com/AntelopeJS/interface-mongodb/pull/79))
+- **deps:** Update antelopejs packages ([#80](https://github.com/AntelopeJS/interface-mongodb/pull/80))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.9 ([#81](https://github.com/AntelopeJS/interface-mongodb/pull/81))
+- **deps:** Update dependency @antelopejs/tooling-configs to v0.11.10 ([#82](https://github.com/AntelopeJS/interface-mongodb/pull/82))
+- **deps:** Update dependency @types/node to ^22.20.8 ([#83](https://github.com/AntelopeJS/interface-mongodb/pull/83))
+- **deps:** Update pnpm to v10.34.10 ([#84](https://github.com/AntelopeJS/interface-mongodb/pull/84))
+- **deps:** Update antelopejs packages ([#86](https://github.com/AntelopeJS/interface-mongodb/pull/86))
+- **deps:** Update antelopejs packages ([#87](https://github.com/AntelopeJS/interface-mongodb/pull/87))
+- **deps:** Update antelopejs packages ([#88](https://github.com/AntelopeJS/interface-mongodb/pull/88))
+
+### ✅ Tests
+
+- Run contract tests in pnpm test (Wd1076079-15) ([#85](https://github.com/AntelopeJS/interface-mongodb/pull/85))
+
+### ❤️ Contributors
+
+- Antony Rizzitelli
+
 ## v0.0.9
 
 [compare changes](https://github.com/AntelopeJS/interface-mongodb/compare/v0.0.8...v0.0.9)
